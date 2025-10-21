@@ -1,0 +1,44 @@
+{
+  "auras": {
+    "Common": 347,
+    "Uncommon": 171,
+    "Divinus": 27,
+    "Glacier": 9,
+    "Good": 154,
+    "Natural": 97,
+    "Ink": 3,
+    "Rare": 56,
+    "Crystallized": 15,
+    "Aquamarine": 3,
+    "Wind": 7,
+    "Jackpot": 3,
+    "Topaz": 10,
+    "Forbidden": 2,
+    "Gilded": 3,
+    "Rage": 14,
+    "Sailor": 3,
+    "Stormal": 3,
+    "Exotic": 1,
+    "Emerald": 4,
+    "Permafrost": 2,
+    "Sapphire": 1,
+    "Ruby": 5,
+    "Aegis": 1,
+    "Zeus": 1,
+    "Comet": 1
+  },
+  "potions_inv": {
+    "Lucky": 0,
+    "Oblivion": 0,
+    "Heavenly": 0
+  },
+  "active_potion_effects": [
+    {
+      "type": "Lucky",
+      "rem": 287.74211525917053
+    }
+  ],
+  "rolls": 5,
+  "luck": 11.0,
+  "potions_on_ground": []
+}

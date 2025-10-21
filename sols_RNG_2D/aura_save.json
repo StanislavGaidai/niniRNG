@@ -1,0 +1,26 @@
+{
+  "inventory": {
+    "Rare": 144,
+    "Natural": 299,
+    "Common": 1077,
+    "Crystallized": 32,
+    "Good": 440,
+    "Uncommon": 536,
+    "Divinus": 60,
+    "Topaz": 13,
+    "Emerald": 2,
+    "Gilded": 4,
+    "Forbidden": 10,
+    "Ruby": 7,
+    "Rage": 21,
+    "Aquamarine": 3,
+    "Wind": 14,
+    "Glacier": 18,
+    "Sapphire": 2,
+    "Ink": 2,
+    "Jackpot": 5
+  },
+  "rolls": 1107,
+  "luck": 1.0,
+  "equipped": "Crystallized"
+}

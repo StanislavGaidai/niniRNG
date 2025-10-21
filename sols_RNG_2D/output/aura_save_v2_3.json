@@ -1,0 +1,10 @@
+{
+  "auras": {},
+  "potions_inv": {
+    "Heavenly": 1
+  },
+  "active_potion_effects": [],
+  "rolls": 0,
+  "luck": 1.0,
+  "potions_on_ground": []
+}
